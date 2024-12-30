@@ -36,5 +36,30 @@ but shift really comes alive when you highlight text in a replay tab and ask it 
 
 ## use cases
 
+### creation of HTTP request body from JS code
+From a replay tab: 
 
+_paste in a snippet of js code and prompt_:
+> generate this request body
 
+### dynamic generation of M&R rules
+
+_selects a JSON element like_ `"admin":False`
+
+> generate an M&R rule to make this true
+
+### natural language → HTTPQL
+
+> Search for all .js files that have `isAdmin` in the response
+
+### AI-supplemented memory of IDs, keys, etc
+
+_select some text such as_ `"userId":"123"` & `<ctrl/cmd>+<shift>+M`
+
+<img width="105" alt="image" src="https://github.com/user-attachments/assets/6bb42177-a4b4-4893-8320-31ecd35413df" />
+
+the ai now knows your userId and can auto-populate it into requests. memory can be modified in the shift settings tab.
+
+## automatic AI Replay tab renaming
+
+configured in the shift settings tab, this feature allows you to provide the AI a naming convention for your replay tabs.
