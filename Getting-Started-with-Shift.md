@@ -60,6 +60,6 @@ _select some text such as_ `"userId":"123"` & `<ctrl/cmd>+<shift>+M`
 
 the ai now knows your userId and can auto-populate it into requests. memory can be modified in the shift settings tab.
 
-## automatic AI Replay tab renaming
+### automatic AI Replay tab renaming
 
 configured in the shift settings tab, this feature allows you to provide the AI a naming convention for your replay tabs.
