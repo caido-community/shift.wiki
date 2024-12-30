@@ -7,14 +7,32 @@ if you don't know how to set up caido, [please see this guide.](https://docs.cai
 ## already purchased
 
 ok, so if you've already purchased through the stripe link, you should have gotten an email like this:
-<img width="785" alt="image" src="https://github.com/user-attachments/assets/4085c3f2-0953-4f6b-90cb-b84fbff1f84b" />
+
+<img width="385" alt="image" src="https://github.com/user-attachments/assets/4085c3f2-0953-4f6b-90cb-b84fbff1f84b" />
 
 this will have your API key in it. you can log in to the admin portal for shift here: https://api.shiftplugin.com/static/user_portal.html
 
-## integrating into Caido
+## installing shift into Caido
 
 now that you've got your API key, go ahead and boot up Caido. click `Plugins` -> `Community Store` -> `Install` (shift's row).
-<img width="723" alt="image" src="https://github.com/user-attachments/assets/b1ff28cd-262e-4055-b9ac-f8be54d54901" />
+
+<img width="723" alt="image" src="https://github.com/user-attachments/assets/2bcb2a1a-2c59-4472-9a98-e36549cd6559" />
+
+## setting up shift
+
+ok, last step. now simply navigate to the shift plugin menu and configure the API key in the box. you'll then be automatically navigated to the tutorial page.
+
+
+<img width="813" alt="image" src="https://github.com/user-attachments/assets/8c9dc9c9-3c55-4a2b-a8f5-19f902bada13" />
+
+shift is now configured! from here, you can try a couple of commands like:
+> add an M&R rule to change false to true
+> make a request to example.com
+> show me requests that have the .js extension
+
+but shift really comes alive when you highlight text in a replay tab and ask it to make a modification, so don't forget about that use-case as well, and be sure to thoroughly read the tutorial and below use-cases!
+
+## use cases
 
 
 
