@@ -27,7 +27,9 @@ ok, last step. now simply navigate to the shift plugin menu and configure the AP
 
 shift is now configured! from here, you can try a couple of commands like:
 > add an M&R rule to change false to true
+
 > make a request to example.com
+
 > show me requests that have the .js extension
 
 but shift really comes alive when you highlight text in a replay tab and ask it to make a modification, so don't forget about that use-case as well, and be sure to thoroughly read the tutorial and below use-cases!
